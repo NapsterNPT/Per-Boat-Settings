@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "perboatsettings",
+	"version": "${version}",
+	"name": "Per Boat Settings",
+	"description": "Automatically applies a custom settings profile when you ride a boat, then restores your original settings when you dismount.",
+	"authors": [
+		"napsternpt"
+	],
+	"license": "GPL-3.0-or-later",
+	"icon": "assets/perboatsettings/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"net.napsternpt.perboatsettings.PerBoatSettings"
+		],
+		"client": [
+			"net.napsternpt.perboatsettings.PerBoatSettingsClient"
+		]
+	},
+	"mixins": [
+		"perboatsettings.mixins.json"
+	],
+	"accessWidener": "perboatsettings.accesswidener",
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"sodium": "*",
+		"sodium-extra": "*"
+	}
+}
