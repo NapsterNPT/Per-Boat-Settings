@@ -26,6 +26,7 @@ public class BoatProfile {
         public int mipmapLevels = 4;
         public boolean ambientOcclusion = true;
         public boolean entityShadows = true;
+        public int maxFps = 120;
     }
 
     public static class SodiumSettings {

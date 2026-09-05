@@ -88,6 +88,7 @@ public class BoatSettingsHandler {
         s.mipmapLevels      = client.options.getMipmapLevels().getValue();
         s.ambientOcclusion  = client.options.getAo().getValue();
         s.entityShadows     = client.options.getEntityShadows().getValue();
+        s.maxFps            = client.options.getMaxFps().getValue();
     }
 
     private static void applyVanilla(MinecraftClient client, BoatProfile.VanillaSettings s) {
@@ -116,5 +117,6 @@ public class BoatSettingsHandler {
         client.options.getMipmapLevels().setValue(s.mipmapLevels);
         client.options.getAo().setValue(s.ambientOcclusion);
         client.options.getEntityShadows().setValue(s.entityShadows);
+        client.options.getMaxFps().setValue(s.maxFps);
     }
 }
