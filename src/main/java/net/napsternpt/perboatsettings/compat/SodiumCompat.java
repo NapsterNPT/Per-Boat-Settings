@@ -19,8 +19,7 @@ public class SodiumCompat {
             s.useEntityCulling           = opts.performance.useEntityCulling;
             s.useFogOcclusion            = opts.performance.useFogOcclusion;
             s.useBlockFaceCulling        = opts.performance.useBlockFaceCulling;
-            s.sortingEnabled             = opts.performance.sortingEnabled;
-        } catch (Exception e) {
+        } catch (Throwable e) {
             PerBoatSettings.LOGGER.warn("[PerBoatSettings] Failed to capture Sodium settings.", e);
         }
     }
@@ -50,9 +49,8 @@ public class SodiumCompat {
             opts.performance.useEntityCulling            = s.useEntityCulling;
             opts.performance.useFogOcclusion             = s.useFogOcclusion;
             opts.performance.useBlockFaceCulling         = s.useBlockFaceCulling;
-            opts.performance.sortingEnabled              = s.sortingEnabled;
 
-        } catch (Exception e) {
+        } catch (Throwable e) {
             PerBoatSettings.LOGGER.warn("[PerBoatSettings] Failed to apply Sodium settings.", e);
         }
     }

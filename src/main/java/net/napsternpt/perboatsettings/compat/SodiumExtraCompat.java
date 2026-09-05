@@ -57,7 +57,7 @@ public class SodiumExtraCompat {
             s.cloudHeight         = opts.extraSettings.cloudHeight;
             s.cloudDistance       = opts.extraSettings.cloudDistance;
 
-        } catch (Exception e) {
+        } catch (Throwable e) {
             PerBoatSettings.LOGGER.warn("[PerBoatSettings] Failed to capture Sodium Extra settings.", e);
         }
     }
@@ -111,7 +111,7 @@ public class SodiumExtraCompat {
             opts.extraSettings.cloudHeight      = s.cloudHeight;
             opts.extraSettings.cloudDistance    = s.cloudDistance;
 
-        } catch (Exception e) {
+        } catch (Throwable e) {
             PerBoatSettings.LOGGER.warn("[PerBoatSettings] Failed to apply Sodium Extra settings.", e);
         }
     }
